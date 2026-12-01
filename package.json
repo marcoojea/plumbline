@@ -25,8 +25,8 @@
   "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
     "newman": "^6.2.3",
     "newman-reporter-htmlextra": "^1.23.1",
     "typescript": "^7.0.2"
